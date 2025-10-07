@@ -1,0 +1,83 @@
+{
+  "Approval AI": {
+    "company_line": "Approval AI (https://www.getapproval.ai/)",
+    "founders": [
+      "Arjun Lalwani",
+      "Helly Shah"
+    ],
+    "full_response": "{\"founders\": [\"Arjun Lalwani\", \"Helly Shah\"]}"
+  },
+  "Meteor": {
+    "company_line": "Meteor (https://www.browse.dev/)",
+    "founders": [
+      "Pranav Madhukar",
+      "Farhan Khan"
+    ],
+    "full_response": "{\"founders\": [\"Pranav Madhukar\", \"Farhan Khan\"]}"
+  },
+  "Read AI": {
+    "company_line": "Read AI (https://www.read.ai/)",
+    "founders": [
+      "David Shim",
+      "Rob Williams",
+      "Elliott Waldron"
+    ],
+    "full_response": "{\"founders\": [\"David Shim\", \"Rob Williams\", \"Elliott Waldron\"]}"
+  },
+  "Profound": {
+    "company_line": "Profound (https://www.tryprofound.com/)",
+    "founders": [
+      "James Cadwallader",
+      "Dylan Babbs"
+    ],
+    "full_response": "{\"founders\": [\"James Cadwallader\", \"Dylan Babbs\"]}"
+  },
+  "Wayfinder Bio": {
+    "company_line": "Wayfinder Bio (https://www.wayfinderbio.com/)",
+    "founders": [
+      "David Sparkman-Yager",
+      "Jason Fontana",
+      "Chuhern Hwang"
+    ],
+    "full_response": "{\"founders\": [\"David Sparkman-Yager\", \"Jason Fontana\", \"Chuhern Hwang\"]}"
+  },
+  "Modulus Therapeutics": {
+    "company_line": "Modulus Therapeutics (https://www.modulustherapeutics.com/)",
+    "founders": [
+      "Max Darnell",
+      "Bryce Daines"
+    ],
+    "full_response": "{\"founders\": [\"Max Darnell\", \"Bryce Daines\"]}"
+  },
+  "Persephone Bio": {
+    "company_line": "Persephone Bio (https://persephone.bio/)",
+    "founders": [
+      "Stephanie Culler",
+      "Steve Van Dien"
+    ],
+    "full_response": "{\"founders\": [\"Stephanie Culler\", \"Steve Van Dien\"]}"
+  },
+  "Casium": {
+    "company_line": "Casium (https://www.casium.com/)",
+    "founders": [
+      "Priyanka Kulkarni"
+    ],
+    "full_response": "{\"founders\": [\"Priyanka Kulkarni\"]}"
+  },
+  "Kernel": {
+    "company_line": "Kernel (https://www.onkernel.com/)",
+    "founders": [
+      "Catherine Jue",
+      "Rafael Garcia"
+    ],
+    "full_response": "{\"founders\": [\"Catherine Jue\", \"Rafael Garcia\"]}"
+  },
+  "Rosie": {
+    "company_line": "Rosie (https://www.rosiematch.com/)",
+    "founders": [
+      "Mitra Raman",
+      "Karthika Shankar"
+    ],
+    "full_response": "{\"founders\": [\"Mitra Raman\", \"Karthika Shankar\"]}"
+  }
+}
